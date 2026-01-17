@@ -1,0 +1,24 @@
+name: swapmate
+description: A Flutter app for gifting and swapping second-hand accessories
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  supabase_flutter: ^2.1.1
+  image_picker: ^1.0.4
+  url_launcher: ^6.2.1  # Make sure this is included
+  cached_network_image: ^3.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
